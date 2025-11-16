@@ -1,0 +1,349 @@
+
+*** Running vivado
+    with args -log Main.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Main.tcl
+
+
+
+****** Vivado v2024.1 (64-bit)
+  **** SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Sat Feb  1 12:31:05 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source Main.tcl -notrace
+create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 532.785 ; gain = 200.691
+Command: read_checkpoint -auto_incremental -incremental D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/utils_1/imports/synth_1/Main.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/utils_1/imports/synth_1/Main.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Main -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Device 21-9227] Part: xc7a100tcsg324-1 does not have CEAM library.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 4796
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1401.227 ; gain = 448.090
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Main' [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/Main.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'kernelBuffer' [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/kernelBuffer.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'kernelBuffer' (0#1) [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/kernelBuffer.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'VGA_output' [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/VGA_output.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'counter25MHz' [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/counter25MHz.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'counter25MHz' (0#1) [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/counter25MHz.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'vga_hsync' [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/vga_hsync.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'vga_hsync' (0#1) [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/vga_hsync.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'vga_vsync' [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/vga_vsync.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'vga_vsync' (0#1) [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/vga_vsync.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'VGA_output' (0#1) [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/VGA_output.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'color_generator' [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/color_generator.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'color_generator' (0#1) [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/color_generator.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'Main' (0#1) [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/Main.sv:3]
+WARNING: [Synth 8-3848] Net outputMatrix in module/entity kernelBuffer does not have driver. [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/sources_1/imports/VGA_convolution_project/kernelBuffer.sv:5]
+WARNING: [Synth 8-7129] Port display_image in module VGA_output is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[100] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[99] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[98] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[97] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[96] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[95] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[94] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[93] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[92] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[91] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[90] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[89] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[88] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[87] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[86] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[85] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[84] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[83] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[82] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[81] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[80] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[79] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[78] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[77] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[76] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[75] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[74] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[73] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[72] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[71] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[70] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[69] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[68] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[67] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[66] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[65] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[64] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[63] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[62] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[61] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[60] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[59] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[58] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[57] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[56] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[55] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[54] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[53] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[52] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[51] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[50] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[49] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[48] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[47] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[46] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[45] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[44] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[43] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[42] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[41] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[40] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[39] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[38] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[37] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[36] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[35] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[34] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[33] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[32] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[31] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[30] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[29] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[28] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[27] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[26] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[25] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[24] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[23] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[22] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[21] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[20] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[19] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[18] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[17] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[16] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[15] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[14] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[13] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[12] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[11] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[10] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[9] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[8] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[7] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[6] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[5] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[4] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[3] in module kernelBuffer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port outputMatrix[2] in module kernelBuffer is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1511.832 ; gain = 558.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1511.832 ; gain = 558.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1511.832 ; gain = 558.695
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1511.832 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/constrs_1/imports/VGA_convolution_project/Constraints.xdc]
+Finished Parsing XDC File [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/constrs_1/imports/VGA_convolution_project/Constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/DN/finishingProject/workingProjectReal/workingProjectReal.srcs/constrs_1/imports/VGA_convolution_project/Constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Main_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Main_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1606.312 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1606.312 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 3     
+	   2 Input    9 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Registers : 
+	               10 Bit    Registers := 4     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |BUFG |     1|
+|2     |LUT1 |     2|
+|3     |LUT2 |     3|
+|4     |LUT3 |     7|
+|5     |LUT4 |     8|
+|6     |LUT5 |    10|
+|7     |LUT6 |    13|
+|8     |FDPE |     2|
+|9     |FDRE |    28|
+|10    |IBUF |     2|
+|11    |OBUF |    14|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1606.312 ; gain = 653.176
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:00:37 . Memory (MB): peak = 1606.312 ; gain = 558.695
+Synthesis Optimization Complete : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1606.312 ; gain = 653.176
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1606.312 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1606.312 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 93a0cc91
+INFO: [Common 17-83] Releasing license: Synthesis
+35 Infos, 102 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:45 ; elapsed = 00:00:47 . Memory (MB): peak = 1606.312 ; gain = 1068.469
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1606.312 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/DN/finishingProject/workingProjectReal/workingProjectReal.runs/synth_1/Main.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Main_utilization_synth.rpt -pb Main_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Feb  1 12:32:08 2025...

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Arne Salobir" Host="LAPTOP-AS" Pid="16532" HostCore="16" HostMemory="034046619648">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Arne Salobir" Host="LAPTOP-AS" Pid="12516" HostCore="16" HostMemory="034046619648">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Arne Salobir" Host="LAPTOP-AS" Pid="3456" HostCore="16" HostMemory="034046619648">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Arne Salobir" Host="LAPTOP-AS" Pid="1908" HostCore="16" HostMemory="034046619648">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Arne Salobir" Host="LAPTOP-AS" Pid="25928" HostCore="16" HostMemory="034046619648">
+    </Process>
+</ProcessHandle>

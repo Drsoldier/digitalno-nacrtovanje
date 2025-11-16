@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Oct 29 16:19:20 2024
+# Process ID: 3324
+# Current directory: D:/DN/project03/project03.runs/impl_1
+# Command line: vivado.exe -log rgb_controller.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source rgb_controller.tcl -notrace
+# Log file: D:/DN/project03/project03.runs/impl_1/rgb_controller.vdi
+# Journal file: D:/DN/project03/project03.runs/impl_1\vivado.jou
+# Running On        :Laptop-AS
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :19045
+# Processor Detail  :11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz
+# CPU Frequency     :2304 MHz
+# CPU Physical cores:8
+# CPU Logical cores :16
+# Host memory       :34046 MB
+# Swap memory       :37748 MB
+# Total Virtual     :71795 MB
+# Available Virtual :55561 MB
+#-----------------------------------------------------------
+source rgb_controller.tcl -notrace
